@@ -1,57 +1,80 @@
 :root {
   color-scheme: light;
 
-  /* Papel y tinta */
-  --cream: #f7f1e5;
-  --cream-deep: #efe5d4;
-  --paper: #fffdf8;
+  /* Papel, tinta y soportes */
+  --cream: #ece8dd;
+  --cream-deep: #ddd7c8;
+  --paper: #fbfaf4;
   --white: #ffffff;
-  --ink: #1d1b18;
-  --ink-soft: #49443c;
-  --muted: #776f62;
-  --line: rgba(29, 27, 24, 0.14);
-  --line-strong: rgba(29, 27, 24, 0.62);
+  --ink: #0a0a0a;
+  --ink-soft: #242424;
+  --muted: #605c54;
+  --line: rgba(10, 10, 10, 0.18);
+  --line-strong: rgba(10, 10, 10, 0.86);
 
-  /* Acentos */
-  --coral: #ff5a36;
-  --coral-dark: #c73b1c;
-  --coral-soft: #ffe2d8;
-  --cobalt: #2456d8;
-  --cobalt-dark: #173ea5;
-  --cobalt-soft: #dde7ff;
-  --mustard: #f5c84b;
-  --mustard-soft: #fcefc9;
-  --mint: #bfe6d2;
-  --mint-soft: #e2f5eb;
-  --green: #1f8a5b;
-  --green-soft: #dff4e7;
-  --amber: #966000;
-  --amber-soft: #fff0cc;
-  --red: #b9301a;
-  --red-soft: #ffe2dc;
-  --violet: #6f3fa8;
+  /* Paleta brutalista */
+  --black: #0a0a0a;
+  --near-black: #131313;
+  --offwhite: #f2f0e9;
+  --pink: #ff4fa3;
+  --pink-strong: #ff2e8a;
+  --pink-soft: #ffd6e6;
+  --lime: #c8ff2e;
+  --lime-soft: #f0ffc2;
+  --blue: #2f3bff;
+  --blue-dark: #1f2ad6;
+  --blue-soft: #dfe2ff;
+  --cyan: #8ff5ff;
+  --cyan-soft: #dcfbff;
+  --danger: #e11d48;
+  --danger-soft: #ffe0e7;
+  --grid-light: rgba(10, 10, 10, 0.08);
+  --grid-dark: rgba(242, 240, 233, 0.1);
+
+  /* Alias que usan los componentes existentes */
+  --coral: var(--lime);
+  --coral-dark: #c40062;
+  --coral-soft: var(--lime-soft);
+  --cobalt: var(--blue);
+  --cobalt-dark: var(--blue-dark);
+  --cobalt-soft: var(--blue-soft);
+  --mustard: var(--pink);
+  --mustard-soft: var(--pink-soft);
+  --mint: var(--lime);
+  --mint-soft: var(--lime-soft);
+  --green: #007a45;
+  --green-soft: #d8ffe8;
+  --amber: #8a5a00;
+  --amber-soft: #ffe9a8;
+  --red: var(--danger);
+  --red-soft: var(--danger-soft);
+  --violet: #6a1b9a;
 
   /* Tipografía */
-  --font-display: 'Fraunces Variable', 'Fraunces', Georgia, 'Times New Roman', serif;
-  --font-sans: 'DM Sans Variable', 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+  --font-sans: 'Space Grotesk Variable', 'Space Grotesk', Arial, sans-serif;
+  --font-mono: 'Space Mono', 'Courier New', monospace;
 
-  /* Formas */
-  --radius-sm: 10px;
-  --radius-md: 16px;
-  --radius-lg: 24px;
-  --radius-xl: 30px;
-  --radius-pill: 999px;
+  /* Formas: todo es duro y cuadrado */
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-pill: 0px;
 
-  /* Sombras */
-  --shadow-hard: 4px 4px 0 var(--ink);
-  --shadow-hard-lg: 6px 6px 0 var(--ink);
-  --shadow-soft: 0 18px 42px -26px rgba(29, 27, 24, 0.55);
-  --shadow-card: 0 2px 0 rgba(29, 27, 24, 0.06), 0 18px 36px -26px rgba(29, 27, 24, 0.45);
+  /* Sombras duras */
+  --shadow-hard: 5px 5px 0 var(--ink);
+  --shadow-hard-lg: 8px 8px 0 var(--ink);
+  --shadow-soft: 0 22px 44px -24px rgba(0, 0, 0, 0.65);
+  --shadow-card: 0 1px 0 rgba(10, 10, 10, 0.08), 0 18px 36px -26px rgba(10, 10, 10, 0.5);
+  --shadow-pink: 8px 8px 0 var(--pink);
+  --shadow-lime: 8px 8px 0 var(--lime);
+  --shadow-blue: 8px 8px 0 var(--blue);
 
   /* Medidas */
-  --container: 1180px;
-  --header-height: 76px;
-  --gutter: clamp(1.1rem, 4vw, 1.5rem);
-  --focus-ring: 0 0 0 3px var(--paper), 0 0 0 6px var(--cobalt);
+  --container: 1200px;
+  --header-height: 72px;
+  --gutter: clamp(1.1rem, 4vw, 2rem);
+  --focus-ring: 0 0 0 3px var(--paper), 0 0 0 6px var(--blue);
   --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
