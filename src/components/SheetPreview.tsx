@@ -110,8 +110,8 @@ export function SheetPreview({ side, imposition, faces, assets, settings, classN
               y1={mark.y1}
               x2={mark.x2}
               y2={mark.y2}
-              stroke="#1d1b18"
-              strokeWidth="1.6"
+              stroke="#0a0a0a"
+              strokeWidth="1.8"
               vectorEffect="non-scaling-stroke"
             />
           ))}
@@ -122,10 +122,10 @@ export function SheetPreview({ side, imposition, faces, assets, settings, classN
               y1={guide.y1}
               x2={guide.x2}
               y2={guide.y2}
-              stroke="#2456d8"
-              strokeWidth="2"
-              strokeDasharray="5 4"
-              strokeLinecap="round"
+              stroke="#2f3bff"
+              strokeWidth="2.2"
+              strokeDasharray="6 4"
+              strokeLinecap="butt"
               vectorEffect="non-scaling-stroke"
             />
           ))}
@@ -136,23 +136,33 @@ export function SheetPreview({ side, imposition, faces, assets, settings, classN
               y1={guide.y1}
               x2={guide.x2}
               y2={guide.y2}
-              stroke="#e43d1f"
-              strokeWidth="2.4"
-              strokeLinecap="round"
+              stroke="#ff1f5a"
+              strokeWidth="2.8"
+              strokeLinecap="butt"
               vectorEffect="non-scaling-stroke"
             />
           ))}
           {cutGuides.map((guide, index) => {
             const midX = (guide.x1 + guide.x2) / 2;
             const midY = (guide.y1 + guide.y2) / 2;
+            const badge = Math.max(W, H) * 0.02;
             return (
               <g key={`scissor-${index}`} transform={`translate(${midX} ${midY})`}>
-                <circle r={Math.max(W, H) * 0.019} fill="#fffdf8" stroke="#e43d1f" strokeWidth="1.6" vectorEffect="non-scaling-stroke" />
+                <rect
+                  x={-badge}
+                  y={-badge}
+                  width={badge * 2}
+                  height={badge * 2}
+                  fill="#c8ff2e"
+                  stroke="#0a0a0a"
+                  strokeWidth="1.8"
+                  vectorEffect="non-scaling-stroke"
+                />
                 <text
                   textAnchor="middle"
                   dominantBaseline="central"
                   fontSize={Math.max(W, H) * 0.027}
-                  fill="#e43d1f"
+                  fill="#0a0a0a"
                   style={{ fontFamily: 'sans-serif' }}
                 >
                   ✂

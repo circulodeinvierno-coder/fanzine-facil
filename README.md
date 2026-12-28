@@ -4,9 +4,13 @@ Aplicación web para crear un fanzine desde cero sin saber nada de imprenta: eli
 
 Todo el procesamiento ocurre **en el navegador**. No hay backend, no hay cuentas y los archivos del usuario no se suben a ningún servidor.
 
-![Fanzine Fácil](docs/captura-portada.png)
+> **Rama `estilo-brutalista`.** Esta rama explora una capa visual brutalista sobre la misma aplicación y la misma lógica. La versión editorial original queda intacta en `main`, en la rama local `respaldo-editorial-v1` y en la copia `C:\Users\Usuario\Desktop\Fanzine-Editorial-Backup` (fuera del repositorio). Para volver a la versión original: `git switch main`. Para regresar a esta: `git switch estilo-brutalista`.
 
-> La captura de portada es opcional: puedes generarla con `npm run dev` y guardarla en `docs/captura-portada.png`.
+![Fanzine Fácil · estilo brutalista](docs/captura-portada.png)
+
+*Así se ve la versión original, hoy en `main`:*
+
+![Fanzine Fácil · estilo editorial original](docs/captura-portada-editorial.png)
 
 ## Lo que hace
 
@@ -33,9 +37,21 @@ Todo el procesamiento ocurre **en el navegador**. No hay backend, no hay cuentas
 | PDF de salida | **pdf-lib** | Incrusta imágenes, dibuja guías vectoriales y recorta cada celda con una ruta de recorte. También funciona en el navegador. |
 | Arrastrar y soltar | **@dnd-kit/core** | Accesible con teclado y táctil; no requiere dependencias pesadas. |
 | Iconos | **lucide-react** | Set consistente y ligero. |
-| Tipografías | **@fontsource-variable/fraunces** y **@fontsource-variable/dm-sans** | Se empaquetan con el build; no hay peticiones a Google Fonts en tiempo de ejecución. |
+| Tipografías | **Archivo Black**, **Space Grotesk Variable** y **Space Mono** (paquetes `@fontsource`) | Se empaquetan con el build; no hay peticiones a Google Fonts en tiempo de ejecución. |
 | Pruebas | **Vitest** | Pruebas puras del motor de imposición, creep y colocación de imágenes. |
 | Despliegue | **Vercel** (estático) | `vercel.json` incluido; sin variables de entorno ni funciones serverless. |
+
+### Dirección visual: XEROX BRUTAL
+
+La capa visual de esta rama reinterpreta la app como un fanzine fotocopiado y un cartel de música industrial:
+
+- **Paleta**: negro de fotocopia (`#0a0a0a`), papel crudo (`#f2f0e9`), rosa chicle (`#ff4fa3`), lima ácida (`#c8ff2e`), azul eléctrico (`#2f3bff`) y cian (`#8ff5ff`).
+- **Tipografía**: titulares en Archivo Black, texto corrido en Space Grotesk y etiquetas, botones y metadatos en Space Mono. Todo en mayúsculas donde funciona como cartel.
+- **Forma**: cero radios redondeados, bordes gruesos, sombras duras desplazadas, retículas visibles y bloques de color que se pisan entre sí.
+- **Movimiento**: un ticker lima con mensajes del proyecto entre el héroe y el primer bloque; el resto de las animaciones son las mismas de antes.
+- **Qué no cambió**: imposición, creep, carga de PDF/imágenes, arrastrar y soltar, vista previa, exportación y pruebas. Los únicos archivos de lógica tocados son los colores/tipos de `FormatArt` y los trazos de guía de `SheetPreview`.
+
+El tema vive principalmente en `src/styles/brutalist.css`, cargado al final; los estilos anteriores siguen aportando estructura y responsive. Los tokens de color y tipografía están en `src/styles/tokens.css`, y la base (botones, tags, tooltips, toasts) en `src/styles/base.css`.
 
 ### Por qué no Next.js
 
@@ -93,7 +109,8 @@ La app no tiene rutas de servidor, autenticación ni base de datos. Un SPA de Vi
 │  └─ styles/
 │     ├─ tokens.css / base.css
 │     ├─ landing.css / wizard.css / content.css / preview.css
-│     └─ responsive.css
+│     ├─ responsive.css
+│     └─ brutalist.css           # Capa visual brutalista de esta rama
 ├─ index.html
 ├─ package.json
 ├─ vite.config.ts

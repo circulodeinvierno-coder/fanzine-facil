@@ -125,7 +125,7 @@ export function Landing({ onHome, onStart }: LandingProps) {
           <div className="hero-inner">
             <div className="hero-copy">
               <p className="eyebrow">
-                <Sparkles size={15} aria-hidden="true" /> Fanzines para todo el mundo
+                <Sparkles size={15} aria-hidden="true" /> 00 // Fanzines para todo el mundo
               </p>
               <h1>
                 Tu primer fanzine,
@@ -173,10 +173,31 @@ export function Landing({ onHome, onStart }: LandingProps) {
           </div>
         </section>
 
+        <div className="brutal-ticker" aria-hidden="true">
+          <div className="brutal-ticker-track">
+            {[0, 1].map((group) => (
+              <span className="brutal-ticker-group" key={group}>
+                <b>Fanzine Fácil</b>
+                <i>✦</i>
+                <span>Una hoja</span>
+                <i>✦</i>
+                <span>Ocho caras</span>
+                <i>✦</i>
+                <span>Cero imprenta</span>
+                <i>✦</i>
+                <span>100 % en tu navegador</span>
+                <i>✦</i>
+                <span>PDF listo para imprimir</span>
+                <i>✦</i>
+              </span>
+            ))}
+          </div>
+        </div>
+
         <section className="section section--how" id="como-funciona">
           <div className="section-inner">
             <div className="section-heading">
-              <p className="eyebrow">Así de simple</p>
+              <p className="eyebrow">01 // Así de simple</p>
               <h2>Tres pasos y una hoja de papel</h2>
               <p>No hay cuenta que crear, ni programa que instalar, ni configuración de impresora que descifrar.</p>
             </div>
@@ -197,7 +218,7 @@ export function Landing({ onHome, onStart }: LandingProps) {
           <div className="section-inner">
             <div className="section-heading section-heading--split">
               <div>
-                <p className="eyebrow">Elige tu formato</p>
+                <p className="eyebrow">02 // Elige tu formato</p>
                 <h2>Tres formatos, cero complicaciones</h2>
               </div>
               <p>
@@ -245,7 +266,7 @@ export function Landing({ onHome, onStart }: LandingProps) {
         <section className="section section--features">
           <div className="section-inner">
             <div className="section-heading">
-              <p className="eyebrow">Lo complicado, resuelto</p>
+              <p className="eyebrow">03 // Lo complicado, resuelto</p>
               <h2>Lo difícil lo hacemos nosotros</h2>
               <p>Las cuentas de imprenta se quedan de este lado. Tú solo ves líneas claras, vistas previas y un botón para descargar.</p>
             </div>
@@ -268,7 +289,7 @@ export function Landing({ onHome, onStart }: LandingProps) {
                 <Lock size={28} aria-hidden="true" />
               </div>
               <div className="privacy-copy">
-                <p className="eyebrow eyebrow--light">Privacidad sin letra chica</p>
+                <p className="eyebrow eyebrow--light">04 // Privacidad sin letra chica</p>
                 <h2>Tus páginas son tuyas. De verdad.</h2>
                 <p>
                   Todo el procesamiento ocurre en tu navegador: leer el PDF, dibujar las imágenes, calcular las
@@ -288,7 +309,7 @@ export function Landing({ onHome, onStart }: LandingProps) {
         <section className="section" id="preguntas">
           <div className="section-inner faq-layout">
             <div className="section-heading faq-heading">
-              <p className="eyebrow">Dudas frecuentes</p>
+              <p className="eyebrow">05 // Dudas frecuentes</p>
               <h2>Preguntas de quienes nunca hicieron un fanzine</h2>
               <p>
                 Si te queda alguna duda, escríbenos cuando abras el proyecto en GitHub. Mientras tanto, aquí están
@@ -314,7 +335,7 @@ export function Landing({ onHome, onStart }: LandingProps) {
           <div className="section-inner">
             <div className="final-cta">
               <div>
-                <p className="eyebrow">Ya casi está</p>
+                <p className="eyebrow">06 // Ya casi está</p>
                 <h2>¿Empezamos por una hoja?</h2>
                 <p>Elige un formato, sube lo que tengas y mira cómo se arma. Puedes cambiarlo todo antes de descargar.</p>
               </div>

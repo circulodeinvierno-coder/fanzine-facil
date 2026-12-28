@@ -6,7 +6,16 @@ export default defineConfig({
   server: {
     watch: {
       // Evita que archivos temporales de algunos editores bloqueen el watcher en Windows.
-      ignored: ['**/*.tmpdir/**', '**/.tmp/**', '**/.research/**'],
+      ignored: [
+        '**/*.tmpdir/**',
+        '**/.tmp/**',
+        '**/.research/**',
+        '**/.tools/**',
+        '**/.npm-cache/**',
+        '**/.gh-config/**',
+        '**/.vercel*/**',
+        '**/LocalLow/**',
+      ],
     },
   },
   build: {
